@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REST API User Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <h1>API Directory</h1>
+      <a href="#users">Users</a>
+    </nav>
+    <div class="hero-content">
+      <p class="tag">Public REST API Project</p>
+      <h2>Fetch & Display Dynamic User Data</h2>
+      <p>This mini app uses the Fetch API to load users from JSONPlaceholder and display them dynamically with search and error handling.</p>
+    </div>
+  </header>
+
+  <main class="container" id="users">
+    <section class="toolbar">
+      <div>
+        <h2>User Directory</h2>
+        <p>Search users by name, email, city, or company.</p>
+      </div>
+      <input type="search" id="searchInput" placeholder="Search users..." aria-label="Search users" />
+    </section>
+
+    <section id="status" class="status loading">Loading users...</section>
+    <section id="userGrid" class="user-grid"></section>
+  </main>
+
+  <footer>
+    <p>Made with HTML, CSS and JavaScript Fetch API</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
